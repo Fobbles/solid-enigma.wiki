@@ -6,6 +6,13 @@ https://picsart.com/i/sticker-halo-fault-round-glitch-neon-circle-galaxy-error-2
 
 ![](https://cdn141.picsart.com/299437898296211.png?r1024x1024)
 
+### Alternate Option For Player Character Ball
+
+https://picsart.com/i/sticker-circle-round-glitch-border-neon-error-geometric-305541532166211
+
+![](https://cdn140.picsart.com/305541532166211.png?r1024x1024)
+
+
 ### The Goal
 
 https://picsart.com/i/sticker-glitch-neon-square-frame-geometric-mask-colorful-305299870282211
