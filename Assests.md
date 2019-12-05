@@ -12,6 +12,11 @@ https://picsart.com/i/sticker-circle-round-glitch-border-neon-error-geometric-30
 
 ![](https://cdn140.picsart.com/305541532166211.png?r1024x1024)
 
+### Obstacles
+
+https://picsart.com/i/sticker-x-glitch-277053696090211
+
+![](https://cdn130.picsart.com/277053696090211.png?r1024x1024)
 
 ### The Goal
 
