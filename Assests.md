@@ -26,7 +26,7 @@ https://picsart.com/i/sticker-glitch-neon-square-frame-geometric-mask-colorful-3
 
 ### Background Art
 
-https://www.needpix.com/photo/989701/retro-perspective-grid-tron
+https://pixabay.com/illustrations/abstract-futuristic-model-3293076/
 
 ![](https://cdn.pixabay.com/photo/2018/04/05/15/19/abstract-3293076_1280.jpg)
 
