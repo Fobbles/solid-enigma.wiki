@@ -30,10 +30,3 @@ https://pixabay.com/illustrations/abstract-futuristic-model-3293076/
 
 ![](https://cdn.pixabay.com/photo/2018/04/05/15/19/abstract-3293076_1280.jpg)
 
-https://bytesizedbear.itch.io/retrowave-shaders
-
-
-https://www.pexels.com/photo/glitch-441214/
-
-![](https://images.pexels.com/photos/441214/pexels-photo-441214.png?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260)
-
